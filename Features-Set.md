@@ -1,7 +1,25 @@
 # Features set:
-### Controles 
-### Player (¿Que puede hacer?)
-### Enemy (¿Que puede hacer?)
+### **Controles**
+- Movimiento (atrás(S), izquierda(A), derecha(D), adelante(W))
+- Salto(Space)
+- Agacharse(Shift)
+- Transformarse en objetos  (Si sos prop)(Clic Izq)
+- disparar con un arma (si sos cazador)(Cliq Izq)
+### **Player (¿Que puede hacer?)**
+- Movimiento atrás
+- izquierda
+- derecha
+- adelante
+- Salto
+- Agacharse
+- Transformarse en objetos (Si sos prop)
+- disparar con un arma (si sos cazador)
 ### Weapons (¿Que hacen?)
-### Items (Elementos interactivos)
-### UI - HUD
+Arma del cazador destruye props (arma a distancia con límite de rango, En caso de hacer un hit que no sea un prop esta penaliza al cazador haciendo daño)
+### **Items (Elementos interactivos)**
+- props (objetos a transformarse)
+- Spawn point tanto para los props como para los cazadores.
+- Vida: Para los props tendrán un total que permita 3 hits del cazador (sujeto a cambios ya que afecta la jugabilidad) y el cazador tendrá una vida total que le permita disparar un total de 30 veces. 
+
+### **UI - HUD**
+Como prop tendrías la un HUD de tu vida y un reloj que indica el tiempo, si fueses cazador tendrias una barra con tu vida también y un reloj 
