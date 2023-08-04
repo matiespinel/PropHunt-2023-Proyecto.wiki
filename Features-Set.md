@@ -22,4 +22,6 @@ Arma del cazador destruye props (arma a distancia con límite de rango, En caso 
 - Vida: Para los props tendrán un total que permita 3 hits del cazador (sujeto a cambios ya que afecta la jugabilidad) y el cazador tendrá una vida total que le permita disparar un total de 30 veces. 
 
 ### **UI - HUD**
-Como prop tendrías la un HUD de tu vida y un reloj que indica el tiempo, si fueses cazador tendrias una barra con tu vida también y un reloj 
+- Como prop tendrías la un HUD de tu vida y un reloj que indica el tiempo, si fueses cazador tendrias una barra con tu vida también y un reloj 
+- Menu de inicio en la pantalla de inicio:
+- - 
