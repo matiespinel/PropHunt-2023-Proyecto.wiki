@@ -24,4 +24,18 @@ Arma del cazador destruye props (arma a distancia con límite de rango, En caso 
 ### **UI - HUD**
 - Como prop tendrías la un HUD de tu vida y un reloj que indica el tiempo, si fueses cazador tendrias una barra con tu vida también y un reloj 
 - Menu de inicio en la pantalla de inicio:
-- - 
+  - Titulo del juego
+  - Input del Nickname
+  - Boton de ingreso
+- Canvas de Lobbys en escena de creacion de salas 
+  - Scroll de salas 
+  - Input de creación de salas 
+  - Boton de crear salas
+- Canvas de coneccion a lobby
+  - un pequeño mensaje que diga conectando a la partida 
+- Canvas Sala de espera
+  - Contador de jugadores 
+  - bton de iniciar partida a partir de 2 jugadores
+- Canvas Fin de partida
+  - Indica el equipo ganador 
+  - Boton de regreso a pantalla principal 
