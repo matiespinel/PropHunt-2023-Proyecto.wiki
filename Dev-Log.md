@@ -8,6 +8,7 @@ Me estoy encargando de la capacidad multiplayer y el tema de los bandos si sos p
 - Falta mejorar controlador de prop
 - 3dcameramanager puede ser sometido a cambios. falta el manager que instancia a ambos equipos
 - Soundmanager hecho
+- ARREGLAA EL DISPARO DE ARMAA
 
 ## Objetivos semanales
 ### Mati: HUD individual por player, fin de partida 
